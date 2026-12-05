@@ -1,0 +1,16 @@
+{
+  "name": "Plan kupovine",
+  "short_name": "Plan kupovine",
+  "start_url": "./Plan_kupovine_mobilni.html",
+  "display": "standalone",
+  "background_color": "#f1f6fb",
+  "theme_color": "#172b4d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
